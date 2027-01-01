@@ -4,6 +4,7 @@ from selenium import webdriver
 from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
 from locators import DoskaPageLocators
+from constants import DEFAULT_URL
 
 
 @pytest.fixture
@@ -15,7 +16,7 @@ def driver():
 
 @pytest.fixture
 def registrated_no_logout(driver):
-    driver.get("https://qa-desk.education-services.ru/")
+    driver.get(DEFAULT_URL)
     
     WebDriverWait(driver, 3).until(expected_conditions.visibility_of_element_located(DoskaPageLocators.login_and_reg_button))
     driver.find_element(*DoskaPageLocators.login_and_reg_button).click()

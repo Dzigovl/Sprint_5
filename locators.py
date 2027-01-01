@@ -15,7 +15,7 @@ class DoskaPageLocators:
     error_registration_text = [By.XPATH, ".//div[@class='popUp_inputColumn__RgD8n']/div/span[text()='Ошибка']"]
     logout_button = [By.XPATH, ".//div[@class='columnSmall']/button"]
     make_ad = [By.XPATH, ".//button[text()='Разместить объявление']"]
-    autorise_ad_warn = [By.XPATH, ".//form[@class='popUp_shell__LuyqR']/div[@class='popUp_titleRow__M7tGg']/h1[@class='h1']"]
+    autorise_ad_warn = [By.XPATH, ".//form[@class='popUp_shell__LuyqR']/div[@class='popUp_titleRow__M7tGg']/h1[text()='Чтобы разместить объявление, авторизуйтесь']"]
 
 class AdvLocators:
     name_form = [By.NAME, "name"]
